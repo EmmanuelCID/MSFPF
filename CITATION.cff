@@ -1,0 +1,35 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Proyecto Final: Aterosclerosis periférica multisegmentaria
+  con calcificación arterial
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Emmanuel
+    family-names: Cid
+    email: l23212187@tijuana.tecnm.mx
+    affiliation: TecNM/ITT
+  - given-names: Diego
+    family-names: Macias
+    email: l23212212@tijuana.tecnm.mx
+    affiliation: TecNM/ITT
+  - given-names: Yesenia
+    family-names: Munguía
+    email: l23212217@tijuana.tecnm.mx
+    affiliation: TecNM/ITT
+repository-code: 'https://github.com/EmmanuelCID/MSFPF'
+keywords:
+  - sistema cardiovascular
+  - aterosclerosis periférica
+  - circuito RLC
+  - modelo matemático
+  - controlador PID
+  - simulaciones numéricas
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-11-27'
