@@ -61,7 +61,7 @@ Se comparan un escenario de referencia y un caso alterado mediante la modificaci
 
 **Alcance:** los parámetros eléctricos son didácticos; las señales se expresan en voltios dentro de la analogía y **no constituyen mediciones de presión clínica en mmHg ni un modelo validado para diagnóstico o tratamiento**.
 
-**Palabras clave:** sistema cardiovascular; aterosclerosis periférica; calcificación arterial; estenosis; circuito RLC; modelo de tercer orden; complianza; inertancia; PID; MATLAB; Simulink; Python.
+**Palabras clave:** sistema cardiovascular; aterosclerosis periférica; circuito RLC; modelo matemático; controlador PID; simulaciones numéricas.
 
 [Volver al contenido](#contenido)
 
