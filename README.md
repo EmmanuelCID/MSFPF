@@ -369,8 +369,6 @@ El archivo [sistema.slx](sistema.slx) contiene dos subsistemas principales: **Co
 
 En el nivel superior se utiliza `Pulse Generator` (100 V, 1 s y 30 %), así como bloques `To Workspace` para registrar las señales `F`, `Fsx`, `Fsy`, `PID`, `CE` y `EID`. El modelo entregado también contiene salidas individuales para las distintas representaciones. La figura principal de MATLAB se genera con `F`, `Fsx`, `Fsy` y `PID`.
 
-**Nota de verificación:** en cada subsistema EID se observan dos bloques `Integrator` y un bloque `Derivative`; conviene revisar su conexión y consistencia con el modelo de tercer orden antes de afirmar equivalencia exacta. La existencia de las distintas representaciones en el archivo no equivale por sí sola a demostrar que todas coinciden numéricamente. Para una verificación completa, comparar FT, CE y EID con las mismas condiciones iniciales, parámetros y entrada, por separado para control y caso.
-
 [Volver al contenido](#contenido)
 
 ---
