@@ -501,7 +501,7 @@ def sistema(R0, Rest, L, Cprox, Cdist, Rout):
 ```
 
 <p align="center">
-  <img src="Proyecto_python.png" alt="Gráfica de Python: entrada, control, caso y respuesta con PID, de 0 a 5 segundos" width="900">
+  <img src="Proyecto_python.pdf" alt="Gráfica de Python: entrada, control, caso y respuesta con PID, de 0 a 5 segundos" width="900">
 </p>
 
 ### Comparación entre herramientas
