@@ -232,7 +232,7 @@ P_A(t)=P_A(0)+\frac{1}{C_{dist}}\int_0^t
 }
 $$
 
-Los tres elementos de almacenamiento independientes, $C_{prox}$, $L$ y $C_{dist}$, dan lugar a un sistema de **tercer orden**. Estas expresiones constituyen la base para la representación mediante integradores en Simulink. El desarrollo manuscrito puede consultarse en [Análisis_matemático.pdf](<Análisis_matemático.pdf>).
+Los tres elementos de almacenamiento independientes, $C_{prox}$, $L$ y $C_{dist}$, dan lugar a un sistema de **tercer orden**. Estas expresiones constituyen la base para la representación mediante integradores en Simulink. El desarrollo manuscrito puede consultarse en [Analisis_matematico.pdf](Analisis_matematico.pdf).
 
 [Volver al contenido](#contenido)
 
