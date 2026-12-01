@@ -652,18 +652,54 @@ python Python.py
 
 ---
 
+
 <a id="llm"></a>
 ## 22. Declaración de uso de modelos de lenguaje
 
-**Herramienta utilizada:** ChatGPT (modelo de lenguaje de OpenAI).
+### Modelo de lenguaje utilizado
 
-**Finalidad:** apoyo en la redacción y organización de este `README.md`, síntesis de los materiales aportados y revisión de la coherencia descriptiva entre el circuito, las ecuaciones, el código y las figuras. La bitácora del equipo también registra una actividad de apoyo con un LLM para la interpretación de la analogía fisiológica y la elección de la señal de entrada.
+Se utilizó **Gemini**, modelo de lenguaje desarrollado por Google, como herramienta de apoyo durante la etapa inicial de investigación y conceptualización del proyecto final.
 
-**Fuentes bibliográficas:** las referencias incluidas en el apartado siguiente proceden de la bitácora del equipo. Antes de declarar que fueron verificadas y consultadas directamente, el equipo debe confirmar sus datos bibliográficos y la utilización de cada fuente.
+### Finalidad de su uso
 
-**Responsabilidad académica:** el equipo debe declarar que el desarrollo matemático y el código fueron realizados por sus integrantes, quienes asumen la responsabilidad de revisarlos y verificar su corrección. Los archivos de análisis, Simulink, MATLAB y Python aquí documentados fueron aportados como materiales del equipo; la ayuda de ChatGPT con el README no equivale a autoría de dichos archivos. **Los tres integrantes deben confirmar esta declaración antes de publicarla**.
+El uso de Gemini tuvo como propósito complementar la investigación preliminar sobre el sistema cardiovascular y la aterosclerosis periférica multisegmentaria con calcificación arterial. Se empleó para facilitar la interpretación de los procesos fisiológicos mediante una analogía eléctrica, justificar las modificaciones propuestas entre los escenarios de control y caso, y analizar la selección de una señal de entrada adecuada para las simulaciones.
+
+### Actividades realizadas con apoyo del LLM
+
+1. **Interpretación fisiológica:** descripción general de la aterosclerosis periférica, la estenosis arterial y la pérdida de distensibilidad asociada con la calcificación vascular.
+
+2. **Analogía electrohidráulica:** identificación de las correspondencias entre los componentes eléctricos $R_0$, $R_{est}$, $L$, $C_{prox}$, $C_{dist}$ y $R_{out}$ y las propiedades hemodinámicas del sistema cardiovascular.
+
+3. **Justificación de los parámetros:** análisis cualitativo de las diferencias entre el individuo sano y el caso patológico, considerando el incremento de las resistencias, la reducción de las capacitancias y la modificación de la inertancia. Los valores numéricos fueron seleccionados heurísticamente por el equipo.
+
+4. **Selección de la señal de entrada:** comparación de señales escalón, sinusoidal y pulsos rectangulares. Se seleccionó un tren de pulsos de amplitud de 100 V, duración de 0.3 s y periodo de 1 s como representación eléctrica simplificada del comportamiento pulsátil cardiovascular.
+
+5. **Orientación bibliográfica:** identificación de fuentes académicas relacionadas con fisiología cardiovascular, modelos Windkessel y modelado de la circulación sanguínea.
+
+### Fuentes bibliográficas sugeridas por el LLM
+
+Como parte de la investigación preliminar se identificaron las siguientes referencias, posteriormente revisadas y utilizadas por los integrantes del equipo como sustento teórico del proyecto:
+
+1. Guyton, A. C., y Hall, J. E. (2016). *Tratado de Fisiología Médica* (13.ª ed.). Elsevier.
+
+2. Westerhof, N., Lankhaar, J. W., y Westerhof, B. E. (2009). *The arterial Windkessel*. *Medical & Biological Engineering & Computing, 47*(2), 131–141. https://doi.org/10.1007/s11517-008-0359-2
+
+3. Nichols, W. W., O'Rourke, M. F., y Vlachopoulos, C. (2011). *McDonald's Blood Flow in Arteries: Theoretical, Experimental and Clinical Principles* (6.ª ed.). Hodder Arnold.
+
+4. Shi, Y., Lawford, P., y Hose, R. (2011). *Review of Zero-D and 1-D Models of Blood Flow in the Cardiovascular System*. *BioMedical Engineering OnLine, 10*, artículo 33. https://doi.org/10.1186/1475-925X-10-33
+
+Estas fuentes se incorporaron al apartado de referencias del proyecto para respaldar la descripción fisiológica, la interpretación del circuito y los fundamentos del modelado cardiovascular.
+
+### Declaración de autoría y responsabilidad académica
+
+Declaramos que **el desarrollo matemático y la programación del proyecto fueron realizados por los integrantes del equipo**. Esto comprende la aplicación de las leyes de Kirchhoff, la formulación de ecuaciones integro-diferenciales, la obtención de las funciones de transferencia, el cálculo del error en estado estacionario, el análisis de estabilidad y la determinación de los polos.
+
+Asimismo, la construcción de los circuitos equivalentes, la implementación de los modelos en MATLAB/Simulink y Simscape Electrical, el desarrollo del código en Python y la configuración del controlador PID fueron realizados por los estudiantes.
+
+El modelo de lenguaje Gemini se utilizó como herramienta complementaria de investigación y orientación conceptual, sin sustituir el desarrollo matemático, la programación ni la interpretación de los resultados. Los integrantes del equipo asumen la responsabilidad académica por los procedimientos, cálculos, modelos y resultados presentados.
 
 [Volver al contenido](#contenido)
+
 
 ---
 
