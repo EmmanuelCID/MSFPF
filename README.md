@@ -650,12 +650,6 @@ python -m pip install numpy matplotlib control
 python Python.py
 ```
 
-El programa muestra los coeficientes, polos y la función de transferencia de lazo cerrado, genera las curvas y guarda `Proyecto.pdf` en la carpeta de ejecución. En esta entrega se incluye la figura original recibida con el nombre `Proyecto_python.pdf`; no se sustituyó por una ejecución nueva.
-
-### Comparación adicional recomendada
-
-Para verificar cuantitativamente las tres representaciones (FT, CE y EID), exportar sus respuestas de Simulink y calcular las diferencias máximas respecto a una misma base temporal. Esta evaluación adicional no se presenta como realizada en los archivos suministrados.
-
 [Volver al contenido](#contenido)
 
 ---
