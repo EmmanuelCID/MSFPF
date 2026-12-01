@@ -399,8 +399,6 @@ La función de graficación representa cuatro señales: entrada $P_{ao}(t)$, sal
   <img src="Proyecto_matlab.png" alt="Respuestas de MATLAB: entrada, control, caso y salida del caso con PID" width="900">
 </p>
 
-**Corrección editorial sugerida:** en el cuaderno, el eje vertical conserva la etiqueta `$V_s(t)\ [V]$`, procedente de otra práctica. Para este proyecto debe etiquetarse como `$P_A(t)\ [V]$`, manteniendo la unidad eléctrica de la simulación. El archivo de imagen original se conserva sin editar.
-
 [Volver al contenido](#contenido)
 
 ---
