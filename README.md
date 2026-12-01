@@ -500,8 +500,6 @@ def sistema(R0, Rest, L, Cprox, Cdist, Rout):
     return ctrl.tf([1], [a3, a2, a1, a0])
 ```
 
-El código compartido calcula además los polos y produce una gráfica para **0 a 5 s**, que se presenta en [Proyecto_python.pdf](Proyecto_python.pdf). Para visualizarla directamente en GitHub se incluye también su representación en PNG:
-
 <p align="center">
   <img src="Proyecto_python.png" alt="Gráfica de Python: entrada, control, caso y respuesta con PID, de 0 a 5 segundos" width="900">
 </p>
