@@ -147,10 +147,6 @@ El circuito propuesto combina una rama principal de transporte con dos elementos
 
 ### Circuito construido en Simscape Electrical
 
-<p align="center">
-  <img src="Circuito_equivalente.png" alt="Circuito eléctrico RLC de tercer orden construido en Simscape Electrical" width="850">
-</p>
-
 El circuito contiene $R_0$ en serie con la fuente. Después de $R_0$ se conecta $C_{prox}$ hacia tierra; enseguida se encuentran $R_{est}$ y $L$ en serie, y en el nodo final se conectan $C_{dist}$ y $R_{out}$ en paralelo. La salida se mide en ese último nodo.
 
 **Fuente del esquema:** recorte del circuito mostrado en la [bitácora del proyecto](Proyecto_Bitacora.pdf), página 1. También se conserva el modelo editable [sistema.slx](sistema.slx).
@@ -500,8 +496,6 @@ def sistema(R0, Rest, L, Cprox, Cdist, Rout):
     return ctrl.tf([1], [a3, a2, a1, a0])
 ```
 
-[Ver gráfica de Python: entrada, control, caso y respuesta con PID](Proyecto_python.pdf)
-
 ### Comparación entre herramientas
 
 | Verificación | Evidencia disponible | Observación |
@@ -610,7 +604,6 @@ flowchart TD
 | [Proyecto_matlab.png](Proyecto_matlab.png) | Entrada, control, caso y tratamiento durante 10 s | Figura de MATLAB |
 | [Python.py](Python.py) | Plantas de tercer orden, polos, PID y simulación | Código Python |
 | [Proyecto_python.pdf](Proyecto_python.pdf) | Comparación generada por Python durante 5 s | Figura vectorial |
-| [Proyecto_python.png](Proyecto_python.png) | Vista PNG de la figura de Python | Visualización en el README |
 | [Controlador.png](Controlador.png) | Ganancias PID y métricas de sintonización | Evidencia del controlador |
 | [BioRender.png](BioRender.png) | Representación biológica y analogía eléctrica | Diagrama fisiológico |
 | [Ensayo gráfico.pdf](<Ensayo gráfico.pdf>) | Ensayo gráfico del proyecto final| Incorporado |
