@@ -500,9 +500,7 @@ def sistema(R0, Rest, L, Cprox, Cdist, Rout):
     return ctrl.tf([1], [a3, a2, a1, a0])
 ```
 
-<p align="center">
-  <img src="Proyecto_python.pdf" alt="Gráfica de Python: entrada, control, caso y respuesta con PID, de 0 a 5 segundos" width="900">
-</p>
+[Ver gráfica de Python: entrada, control, caso y respuesta con PID](Proyecto_python.pdf)
 
 ### Comparación entre herramientas
 
