@@ -602,8 +602,6 @@ flowchart TD
 <a id="archivos"></a>
 ## 20. Materiales del repositorio
 
-La siguiente tabla contiene **enlaces relativos reales** a los archivos incluidos en el directorio principal de este paquete, de modo que puedan consultarse desde GitHub cuando se suban junto al `README.md`.
-
 | Archivo | Contenido | Uso |
 |---|---|---|
 | [Analisis_matematico.pdf](Analisis_matematico.pdf) | Circuito, derivación de funciones de transferencia, error, polos y ecuaciones | Desarrollo matemático |
