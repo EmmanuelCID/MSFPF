@@ -614,14 +614,10 @@ flowchart TD
 | [Proyecto_python.pdf](Proyecto_python.pdf) | Comparación generada por Python durante 5 s | Figura vectorial |
 | [Proyecto_python.png](Proyecto_python.png) | Vista PNG de la figura de Python | Visualización en el README |
 | [Controlador.png](Controlador.png) | Ganancias PID y métricas de sintonización | Evidencia del controlador |
-| [Circuito_equivalente.png](Circuito_equivalente.png) | Circuito extraído de la bitácora | Vista directa del circuito |
 | [BioRender.png](BioRender.png) | Representación biológica y analogía eléctrica | Diagrama fisiológico |
+| [Ensayo gráfico.pdf](<Ensayo gráfico.pdf>) | Ensayo gráfico del proyecto final| Incorporado |
 | [README.md](README.md) | Presentación y guía de reproducción del proyecto | Documento principal |
 | [CITATION.cff](CITATION.cff) | Metadatos para citar el repositorio | Citación académica |
-
-Los archivos `sistema.slx`, `Analisis_matematico.pdf` y `Proyecto_Bitacora.pdf` son **copias renombradas** de los adjuntos originales para facilitar su uso desde el repositorio; se conserva su contenido. El archivo `Proyecto_python.png` es una imagen derivada del PDF original. El archivo `Circuito_equivalente.png` es un recorte de la bitácora. No se ha modificado el contenido de los códigos, modelos ni las gráficas proporcionadas.
-
-**Pendiente para cumplir íntegramente el instructivo:** incorporar el **ensayo gráfico** como archivo independiente cuando esté elaborado. No se encontró ese entregable entre los materiales compartidos para esta versión.
 
 [Volver al contenido](#contenido)
 
